@@ -1,0 +1,240 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+\usepackage{graphicx}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Snehil Kumar} \\ \vspace{1pt}
+    Bengaluru, India \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91-9155981635 ~ \href{mailto:x@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  {snehil.kumar09@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/snehilkumarr/}{\raisebox{-0.2\height}\faLinkedin\ {linkedin.com/snehilkumarr}}  ~
+    \href{https://github.com/snehil21}{\raisebox{-0.2\height}\faGithub\ {github.com/snehil21}} ~
+    % \href{https://theworkofsnehil.netlify.app/}{\raisebox{-0.2\height}\faBriefcase\ {Portfolio}}
+    % \vspace{-8pt}
+\end{center}
+
+
+%-----------Work Experience-----------
+\section{WORK EXPERIENCE}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Cimpress India}{August 2024 - Present}
+        {\textbf{Software Engineer}}
+      {\includegraphics[width=2cm]{4eb61deb-b507-4d80-91ef-bcf5959684d9.png}}
+\resumeItemListStart
+\resumeItem{\textbf{Serverless Migration \& Scale:} Migrated a high-throughput shipment processing service handling \textbf{1M+ events/day} from ECS (Fargate) to AWS Serverless (Lambda, SQS, SNS), designing event-driven workflows and ensuring \textbf{zero-downtime deployment}, reduced infrastructure costs by \textbf{~35\%} and improved processing latency by \textbf{~50\%}, while seamlessly handling \textbf{2x peak traffic spikes}.}
+
+\resumeItem{\textbf{GenAI Logomaker Monetization System:} \textbf{Designed and implemented} a production-ready credit purchase and allocation system integrated with checkout and payment flows; designed event-driven processing using \textbf{AWS SNS + webhooks}, ensuring reliability via  validating scalability to \textbf{10K+ orders/day} through load testing.}
+
+\resumeItem{\textbf{Shipment Tracking \& Data Processing:} Built scalable parsing pipelines supporting multiple formats (CSV, EDI, XML, JSON, \textbf{line-length delimited}), including custom logic for fixed-width record extraction; processed \textbf{50K+ records/day} and reducing parsing errors by \textbf{25\%}.}
+
+\resumeItem{\textbf{Carrier Integration \& Mapping:} Integrated (\textbf{Canada Post, France Express}) with manufacturing systems to enable end-to-end shipment creation and manifest generation at carrier endpoints; Added carrier-specific data transformation layers, supporting \textbf{10K+ shipments/month}.}
+
+  \resumeItem{\textbf{System Reliability \& On-Call Ownership:} Consistently served as on-call engineer for backend services, monitoring and resolving production incidents across distributed systems handling \textbf{1M+ events/day}, ensuring high availability.}
+\resumeItemListEnd
+\vspace{-16pt}
+\vspace{5pt}
+%-----------Internships-----------
+\section{INTERNSHIPS}
+  \resumeSubHeadingListStart
+\resumeSubheading
+  {Oracle Financial Services Software}{July 2023 - September 2023}
+      {\textbf{Java Developer Intern}}
+  {\includegraphics[width=2cm]{Oracle_logo.svg.png}}
+  \resumeItemListStart
+\resumeItem{\textbf{Application Metric Emitter (AME):} Collaborated in a \textbf{4-member team} to design and build a multi-threaded metrics collection system using \textbf{ScheduledExecutorService (4 threads)}, executing \textbf{4+ concurrent queries} across \textbf{2 Oracle DB instances} at \textbf{10–15s intervals} for near real-time monitoring.}
+
+\resumeItem{Engineered a \textbf{config-driven architecture} (XML/properties) and implemented \textbf{connection pooling}, enabling scalable and reusable database integrations while reducing connection overhead.}
+
+\resumeItem{Enabled reliable data ingestion and logging pipelines using \textbf{Log4j}, ensuring consistent metric tracking, anomaly detection, and graceful shutdown of scheduled tasks.}  \resumeItemListEnd
+    \vspace{5pt}
+
+    \resumeSubheading
+      {Enitiate Esports}{October 2023 - December 2023}
+        {\textbf{FrontEnd Intern}}
+      {\includegraphics[width=2.5cm]{WhatsApp Image 2023-10-24 at 4.53.39 PM.jpeg}}
+      \resumeItemListStart
+\resumeItem{\textbf{Frontend Development (React/Next.js):} Developed a scalable user profile feature for platform using \textbf{Next.js and Material-UI}, enabling dynamic user data rendering and enhancing user discoverability and recruiter engagement.}
+      \resumeItemListEnd
+\vspace{-16pt}
+\vspace{5pt}
+%-----------PROJECTS-----------
+\section{PROJECTS}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{RESUME BUILDER} $|$ \emph{React Js, HTML, CSS, JavaScript}}{\href{https://resumecraft.netlify.app/}{\raisebox{-0.2\height}\faDesktop\ {Demonstration}} - \href{https://github.com/snehil21/ResumeCraft}{\raisebox{-0.2\height}\faGithub\ {GitHub}}}
+          \resumeItemListStart
+          \vspace{4pt}
+            \resumeItem{An innovative \textbf{resume builder application}, built using React, that empowers users to effortlessly craft personalized resumes.Guides users through the creation process, allowing them to input information across \textbf{7 well-defined sections}}
+            \resumeItem{The application offers \textbf{drag-and-drop functionality}, enabling the \textbf{seamless rearrangement} of resume sections.}
+          \resumeItemListEnd
+          \vspace{-5pt}
+
+    \resumeSubHeadingListEnd
+\vspace{1pt}
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Nitte Meenakshi Institute of Technology, Bengaluru} {December 2020 -- June 2024}
+      {Bachelor of Engineering in Computer Science and Engineering}{CGPA: 7.77}
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{TECHNICAL SKILLS}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C++, Java, JavaScript(TypeScript), SQL
+} \\
+     \textbf{Developer Tools}{: VS Code, Eclipse, NetBeans, Git, GitHub, MySQL, MongoDB, Zustand } \\
+     \textbf{Web Technologies/Frameworks}{: HTML, CSS, JavaScript, React Js, Next Js, Node Js, Nest Js } \\
+    \textbf{Cloud/Infra}{: AWS(Lambda, SQS, SNS, Cloudwatch, API Gateway), Terraform, Docker, Gitlab(CI/CD)} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+
+%-----------INVOLVEMENT---------------
+\section{CODING PROFILES}
+    \resumeSubHeadingListStart
+            \resumeItemListStart
+                \resumeItem{Addressed over \textbf{1200 problems} on \textbf{GFG}, earned a spot in \textbf{top 100} on the platform}{\href{https://auth.geeksforgeeks.org/user/snehilthakur/practice}{\raisebox{-0.2\height}\faLink\ {\textbf{GeeksForGeeks Link}}}
+
+                 \resumeItem{Accomplished \textbf{4-star} rank on \textbf{CodeChef} with \textbf{max rating of 1805}.}{\href{https://www.codechef.com/users/snehil21}{\raisebox{-0.2\height}\faLink\ {\textbf{CodeChef Link}}}
+                 
+                \resumeItem{Solved \textbf{500+ problems}, attained \textbf{Knight title (1975 max rating)} on \textbf{LeetCode}.}{\href{https://leetcode.com/snehilthakur21/}{\raisebox{-0.2\height}\faLink\ {\textbf{LeetCode Link}}}
+
+               
+
+
+                
+
+            \resumeItemListEnd
+        
+    \resumeSubHeadingListEnd
+
+
+\end{document}
